@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>stalacth</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{
+      background:#000;
+      color:#ddd;
+      font-family:'JetBrains Mono',monospace;
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      padding:20px;
+      overflow:hidden;
+    }
+    nav{
+      position:fixed;top:15px;
+      background:rgba(0,0,0,0.8);
+      padding:8px 20px;
+      border-radius:8px;
+      backdrop-filter:blur(4px);
+    }
+    nav a{
+      color:#aaa;
+      text-decoration:none;
+      margin:0 12px;
+      font-size:0.9rem;
+    }
+    nav a:hover{color:#fff}
+    
+    .card{
+      background:#111;
+      padding:30px;
+      border-radius:12px;
+      text-align:center;
+      max-width:500px;
+      width:100%;
+      opacity:0;
+      transform:scale(1.4);
+      animation:zoomOut 0.9s ease-out forwards;
+    }
+    
+    @keyframes zoomOut{
+      to{
+        opacity:1;
+        transform:scale(1);
+      }
+    }
+    
+    .avatar{
+      width:100px;height:100px;
+      border-radius:50%;
+      border:2px solid #444;
+      margin-bottom:15px;
+      object-fit:cover;
+      transition:transform 0.3s ease;
+      cursor:pointer;
+    }
+    .avatar:hover{
+      transform:scale(1.15);
+    }
+    
+    h1{font-size:1.8rem;margin-bottom:8px}
+    p{font-size:0.95rem;margin-bottom:12px}
+    .social{margin-top:15px}
+    .social a{
+      color:#aaa;
+      font-size:1.3rem;
+      text-decoration:none;
+    }
+    .social a:hover{color:#fff}
+    .footer{
+      margin-top:30px;
+      font-size:0.8rem;
+      color:#666;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#home">home</a>
+    <a href="#about">about</a>
+    <a href="#projects">projects</a>
+  </nav>
+
+  <div class="card">
+    <img src="https://i.pinimg.com/736x/19/c9/eb/19c9ebf329bfa43488ebf2f930e42284.jpg" alt="stalacth" class="avatar">
+    <h1>Hi, I'm stalacth</h1>
+    <p>software developer · windows · python</p>
+    <div class="social">
+      <a href="https://github.com/stalacth" target="_blank">GitHub</a>
+    </div>
+  </div>
+
+  <p class="footer">made by stalacth</p>
+
+</body>
+</html>
